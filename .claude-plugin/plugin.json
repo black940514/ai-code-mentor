@@ -1,0 +1,6 @@
+{
+  "name": "ai-code-mentor",
+  "version": "1.0.0",
+  "description": "AI가 생성한 코드를 이해하도록 돕는 교육용 스킬",
+  "skills": "./skills/"
+}

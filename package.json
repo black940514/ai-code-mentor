@@ -1,0 +1,29 @@
+{
+  "name": "ai-code-mentor",
+  "version": "1.0.0",
+  "description": "AI가 생성한 코드를 이해하도록 돕는 Claude Code 스킬",
+  "type": "module",
+  "files": [
+    "skills",
+    "references",
+    "examples",
+    ".claude-plugin",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/black940514/ai-code-mentor.git"
+  },
+  "homepage": "https://github.com/black940514/ai-code-mentor",
+  "author": "black940514",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "ai",
+    "ml",
+    "education",
+    "code-explanation"
+  ]
+}

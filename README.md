@@ -8,6 +8,33 @@
 
 ---
 
+## ⚡ 30초 빠른 시작
+
+### 1단계: 설치
+터미널에서 실행:
+```bash
+# 추천 방법: Claude Code marketplace에서 설치
+claude plugin add ai-code-mentor
+
+# 또는 수동 설치
+cp ai-code-mentor.md ~/.claude/commands/
+```
+
+### 2단계: 사용
+Claude Code에서 자연어로 물어보세요:
+```
+"이 코드 설명해줘"
+"왜 이 값을 선택했을까?"
+"이 줄 없으면 뭐가 안돼?"
+```
+
+### 3단계: 완료
+**끝!** 이제 AI가 짜준 코드를 진짜 이해할 수 있습니다.
+
+**더 자세히:** 아래의 "사용법" 섹션으로 이동
+
+---
+
 ## 🤔 왜 이 스킬이 필요한가?
 
 AI 시대에 **코드를 복붙만 하고 원리를 모르는 개발자**가 늘고 있습니다.
@@ -50,26 +77,54 @@ gradient가 폭발합니다. 그래서 0-1로 맞춰주는 거예요."
 
 ## 💻 설치 방법
 
-### Step 1: 스킬 파일 준비
+### 추천 방법: Marketplace에서 설치
+가장 간단한 방법입니다.
+
 ```bash
-# 프로젝트 디렉토리에서
-cp ai-code-mentor.md ~/.claude/commands/
+claude plugin add ai-code-mentor
 ```
 
-### Step 2: Claude Code에서 활성화
+### 대안: 수동 설치
+Marketplace를 사용할 수 없는 경우:
+
 ```bash
-# Claude Code CLI에서
+# 1. 스킬 파일 준비
+cp ai-code-mentor.md ~/.claude/commands/
+
+# 2. Claude Code에서 활성화
+# Claude Code CLI에서:
 /oh-my-claudecode:load-skill ai-code-mentor
 ```
 
-### Step 3: 준비 완료!
-이제 아래 명령어들을 사용할 수 있습니다.
+### 설치 확인
+다음 명령어로 설치 완료를 확인할 수 있습니다:
+```bash
+# 설치된 스킬 목록 확인
+claude plugin list
+```
 
 ---
 
 ## 📖 사용법
 
-### 기본 사용: 라인별 해석 (가장 많이 사용!)
+### 기본 사용: 자연어 물어보기 (추천!)
+
+명령어 없이 Claude Code에서 자연스럽게 물어보세요:
+
+```
+Q: 이 model.py 파일 설명해줄 수 있어?
+A: [전체 파일 라인별 분석]
+
+Q: 15번 줄이 뭐 하는 거야?
+A: [해당 라인 상세 설명]
+
+Q: 이 함수가 없으면 뭐가 안돼?
+A: [부정적 시나리오 분석]
+```
+
+### 명령어 사용: 라인별 해석 (더 명확한 제어)
+
+명령어를 원하면 아래를 사용하세요:
 
 ```bash
 # Python 파일 전체 라인별 분석
@@ -542,17 +597,42 @@ MIT License - 자유롭게 사용, 수정, 배포 가능합니다.
 
 ## ❓ FAQ
 
-**Q: 다른 AI 모델의 코드도 설명해주나요?**
-A: 네! GPT, Claude, Gemini 등 모든 AI 모델이 생성한 코드를 분석합니다.
+### 설치 & 기본
+**Q: Claude Code가 뭔가요?**
+A: Anthropic의 공식 CLI 도구입니다. AI Code Mentor는 Claude Code 위에서 작동하는 확장 기능(스킬)입니다.
 
-**Q: 내 회사 코드도 분석 가능한가요?**
-A: 당연합니다! ML/일반 프로그래밍 모든 코드를 분석합니다.
+**Q: 비용이 드나요?**
+A: Claude Code를 사용하려면 Claude API 키가 필요합니다. AI Code Mentor 자체는 무료이며, Claude API 사용료만 청구됩니다.
 
-**Q: 새로운 프레임워크를 추가할 수 있나요?**
-A: 물론! references 디렉토리에 새로운 개념 문서를 추가하면 됩니다.
+**Q: Windows에서도 작동하나요?**
+A: 네! 모든 운영체제(Windows, macOS, Linux)에서 지원합니다.
+
+### 지원하는 언어/프레임워크
+**Q: 어떤 프로그래밍 언어를 지원하나요?**
+A: Python(가장 상세), JavaScript/TypeScript, Go, Rust, Java 등을 지원합니다.
+
+**Q: PyTorch만 지원하나요?**
+A: 아니요! PyTorch, TensorFlow, JAX, scikit-learn 등 주요 프레임워크를 모두 지원합니다.
+
+**Q: 낡은 레거시 코드도 분석 가능한가요?**
+A: 당연합니다! 나이가 어떻든 코드는 코드입니다. 분석해드립니다.
+
+### 코드 & 보안
+**Q: 다른 AI 모델(GPT, Gemini)이 짜준 코드도 설명해주나요?**
+A: 네! GPT, Claude, Gemini 등 모든 AI가 생성한 코드를 분석합니다.
+
+**Q: 회사 코드도 분석할 수 있나요?**
+A: 당연합니다! 어떤 코드든 분석 가능합니다. Claude API를 통해 처리되므로 보안 정책을 확인하세요.
 
 **Q: 설명이 정확하지 않으면?**
 A: 이슈를 열어주세요. 계속 개선하고 있습니다!
+
+### 고급 기능
+**Q: 새로운 프레임워크를 추가할 수 있나요?**
+A: 물론! references 디렉토리에 새로운 개념 문서를 추가하면 됩니다.
+
+**Q: 내 팀을 위해 커스터마이징할 수 있나요?**
+A: MIT 라이선스이므로 자유롭게 수정하고 배포할 수 있습니다.
 
 ---
 

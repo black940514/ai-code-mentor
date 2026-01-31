@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-code-mentor",
+  "description": "AI가 생성한 코드를 이해하도록 돕는 교육용 스킬",
+  "owner": {
+    "name": "AI Code Mentor",
+    "email": "contact@example.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-code-mentor",
+      "description": "AI가 짜준 코드, 진짜 이해하고 쓰고 있나요? 모든 코드 라인의 '왜?'에 답합니다.",
+      "version": "1.0.0",
+      "author": {
+        "name": "black940514"
+      },
+      "source": ".",
+      "category": "learning",
+      "homepage": "https://github.com/black940514/ai-code-mentor",
+      "tags": ["education", "ml", "ai", "code-explanation", "korean"],
+      "skills": ["./skills/ai-code-mentor"]
+    }
+  ]
+}
